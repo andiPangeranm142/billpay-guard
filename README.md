@@ -322,7 +322,12 @@ payments, 0.45 QOR**. An eighth payment (schedule 1, 0.05 QOR) ran
 19 Nov 2026 through the leash, again gated by a verified ML-DSA-87
 payment intent (Cosmos tx `A9F2CC2E…0A36CB`, block 10368360), executed
 live during the demo-video v2 recording, bringing the total to **8
-payments, 0.50 QOR**. Two further payment attempts were **rejected
+payments, 0.50 QOR**. A ninth payment (schedule 1, 0.05 QOR) ran
+28 Nov 2026 through the leash, gated by the owner's verified ML-DSA-87
+payment intent (Cosmos tx `3BC0F458…02C67`, block 10923120), bringing the
+total to **9 payments, 0.55 QOR**. A tenth payment (schedule 1, 0.05 QOR)
+ran 28 Nov 2026 the same way (Cosmos tx `B3C630A9…6204A`, block 10923205),
+bringing the total to **10 payments, 0.60 QOR**. Two further payment attempts were **rejected
 on-chain** (transactions mined with status `reverted`): one too-soon
 (interval not elapsed) and one cap-reaching (a third 0.1 QOR payment would
 have exceeded schedule 0's 0.25 QOR cap). A third refusal happened at the
@@ -331,10 +336,10 @@ spending-rule check (see "The leash" above). All hashes are recorded in
 [`deployments/demo.json`](deployments/demo.json) — nothing here claims an
 on-chain result that has not happened.
 
-Live state, re-verified 25 Nov 2026 (read back from the contract with
-`npx tsx scripts/verify-live.ts`): the guard holds **0.30 QOR** (0.80 QOR
-deposited − 0.50 QOR paid); schedule 0 has paid 0.2 / 0.25 QOR and is
-`cap-reached`; schedule 1 has paid 0.3 / 0.5 QOR (6/10 payments) and is
+Live state, re-verified 28 Nov 2026 (read back from the contract with
+`npx tsx scripts/verify-live.ts`): the guard holds **0.20 QOR** (0.80 QOR
+deposited − 0.60 QOR paid); schedule 0 has paid 0.2 / 0.25 QOR and is
+`cap-reached`; schedule 1 has paid 0.4 / 0.5 QOR (8/10 payments) and is
 `due`. Both schedules expire 15 Dec 2026.
 
 ## Verification

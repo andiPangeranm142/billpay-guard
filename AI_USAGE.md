@@ -39,8 +39,8 @@ with credit in the README.
    local EVM (including every limit rejection); `vite build` for the
    frontend; Playwright render check of the live demo after deployment.
    On-chain verification was done the same week: the contract deployed on
-   the Diana testnet, the agent runner executed real payments (8
-   payments, 0.50 QOR total, three of them through the
+   the Diana testnet, the agent runner executed real payments (10
+   payments, 0.60 QOR total, five of them through the
    abstract-account leash), a limit rejection was demonstrated
    on-chain, and a leash rejection was proven on-chain (19 Nov 2026: a
    `withdraw()` call outside the leash rule's allowlist was blocked by
@@ -132,7 +132,7 @@ with credit in the README.
 - [x] Contract deployed on qorechain-diana (address in
       `deployments/testnet.json`).
 - [x] Agent executed real on-chain payments (hashes in
-      `deployments/demo.json` — 8 payments, 0.50 QOR total, three
+      `deployments/demo.json` — 10 payments, 0.60 QOR total, five
       through the abstract-account leash).
 - [x] Abstract-account leash live: owner abstract account, agent key
       linked with spending rule `billpay-agent`, three leashed
