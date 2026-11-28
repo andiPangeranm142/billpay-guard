@@ -132,5 +132,29 @@ export const RECORDED_PAYMENTS: RecordedPayment[] = [
     "executedBy": "agent (leashed, intent-verified)",
     "executedAt": "2026-11-19T10:12:39Z",
     "cosmosTx": "A9F2CC2EA4A36BC28AC7AEE6E990DBE6D409F48C07B4F057FA2DC781D70A36CB"
+  },
+  {
+    "scheduleId": 1,
+    "owner": "0x326697b1a1EAd2E0FCa024754Fd5530D7e5cBDee",
+    "payee": "0x5dA52428DE0b9928105175CF00C6435B21AB4779",
+    "amountQor": "0.05",
+    "paidQor": "0.35",
+    "payments": 7,
+    "block": 10923120,
+    "executedBy": "agent (leashed, intent-verified)",
+    "executedAt": "2026-11-28T17:52:46Z",
+    "cosmosTx": "3BC0F4589CCDF3CF96117345E85D21DCB700685D55847E6F793FF8FD13802C67"
+  },
+  {
+    "scheduleId": 1,
+    "owner": "0x326697b1a1EAd2E0FCa024754Fd5530D7e5cBDee",
+    "payee": "0x5dA52428DE0b9928105175CF00C6435B21AB4779",
+    "amountQor": "0.05",
+    "paidQor": "0.4",
+    "payments": 8,
+    "block": 10923205,
+    "executedBy": "agent (leashed, intent-verified)",
+    "executedAt": "2026-11-28T17:54:51Z",
+    "cosmosTx": "B3C630A923A312078EC05CFCF86F32C4F3EC7F8AC25C99E8E7FBC73B25B6204A"
   }
 ];
